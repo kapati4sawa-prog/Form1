@@ -1,3 +1,4 @@
+```html
 <!doctype html>
 <html lang="uk">
 <head>
@@ -14,11 +15,11 @@
 <body>
   <header>
     <div class="wrap top">
-      <a href="index.html" class="logo">⚙ Шестерня</a>
+      <span class="logo">⚙ Шестерня</span>
       <nav id="links" aria-label="Головна навігація">
-        <a href="index.html" class="active" aria-current="page">Головна</a>
-        <a href="services.html">Послуги та ціни</a>
-        <a href="contacts.html">Заявка і контакти</a>
+        <span class="active" aria-current="page">Головна</span>
+        <span>Послуги та ціни</span>
+        <span>Заявка і контакти</span>
         <a href="register.html" class="btn">Реєстрація</a>
       </nav>
     </div>
@@ -35,8 +36,8 @@
           <h1>Ваша техніка знову працює. Швидко і з гарантією.</h1>
           <p class="big">Ремонтуємо пральні машини, холодильники, посудомийки, плити та кондиціонери. Майстер приїде за 2 години або забере техніку в майстерню.</p>
           <div class="buttons">
-            <a class="btn" href="contacts.html">Викликати майстра</a>
-            <a class="btn ghost" href="services.html">Дивитись ціни</a>
+            <span class="btn">Викликати майстра</span>
+            <span class="btn ghost">Дивитись ціни</span>
           </div>
           <div class="facts">
             <div><b>0 ₴</b><span>діагностика при ремонті</span></div>
@@ -66,9 +67,9 @@
         <h2>З чим ми працюємо</h2>
         <p>Три найчастіші звернення. Повний перелік і ціни на сторінці послуг.</p>
         <div class="cards">
-          <article class="card"><div class="icon" aria-hidden="true">🌀</div><h3>Пральні машини</h3><p>Підшипники, помпи, ТЕНи, модулі керування. Більшість поломок усуваємо за один візит.</p><a class="more" href="services.html">Ціни на ремонт</a></article>
-          <article class="card"><div class="icon" aria-hidden="true">❄️</div><h3>Холодильники</h3><p>Не морозить, шумить, тече. Заправка фреоном і заміна компресорів з гарантією.</p><a class="more" href="services.html">Ціни на ремонт</a></article>
-          <article class="card"><div class="icon" aria-hidden="true">🌬️</div><h3>Кондиціонери</h3><p>Чистка, діагностика, заправка. Працюємо з побутовими спліт-системами.</p><a class="more" href="services.html">Ціни на ремонт</a></article>
+          <article class="card"><div class="icon" aria-hidden="true">🌀</div><h3>Пральні машини</h3><p>Підшипники, помпи, ТЕНи, модулі керування. Більшість поломок усуваємо за один візит.</p><span class="more">Ціни на ремонт</span></article>
+          <article class="card"><div class="icon" aria-hidden="true">❄️</div><h3>Холодильники</h3><p>Не морозить, шумить, тече. Заправка фреоном і заміна компресорів з гарантією.</p><span class="more">Ціни на ремонт</span></article>
+          <article class="card"><div class="icon" aria-hidden="true">🌬️</div><h3>Кондиціонери</h3><p>Чистка, діагностика, заправка. Працюємо з побутовими спліт-системами.</p><span class="more">Ціни на ремонт</span></article>
         </div>
       </div>
     </section>
@@ -112,7 +113,7 @@
       <div class="wrap">
         <h2>Зламалась техніка? Залиште заявку, ми передзвонимо за 10 хвилин.</h2>
         <p>Дзвінок безкоштовний, ціну називаємо до початку ремонту.</p>
-        <a class="btn" href="contacts.html">Залишити заявку</a>
+        <span class="btn">Залишити заявку</span>
       </div>
     </section>
   </main>
@@ -120,12 +121,28 @@
   <footer>
     <div class="wrap">
       <div class="foot">
-        <div><b class="logo">⚙ Шестерня</b><p>Ремонт побутової техніки вдома і в майстерні.<br>Діагностика безкоштовна, якщо ви ремонтуєтесь у нас.</p></div>
-    <div><b>Сторінки</b><a href="index.html">Головна</a><a href="services.html">Послуги та ціни</a><a href="contacts.html">Заявка і контакти</a><a href="">Реєстрація</a></div>
-    <div><b>Контакти</b><a href="tel:+380440000000">+88005553535</a><a href="mailto:info@shesternya.example">infoshesternya228@gmail.com</a><a href="">С. Боченці, вул. Виноградний Тупик, 13</a></div>
-  </div><div class="copy">© 2026 Шестерня. Всі ваші особисті данні які ви нам надаєте будуть небезпечно зберігатись на наших серверах. Та обовязково будуть надсилатись зловмисникам.</div>
+        <div>
+          <b class="logo">⚙ Шестерня</b>
+          <p>Ремонт побутової техніки вдома і в майстерні.<br>Діагностика безкоштовна, якщо ви ремонтуєтесь у нас.</p>
+        </div>
+        <div>
+          <b>Сторінки</b>
+          <span>Головна</span>
+          <span>Послуги та ціни</span>
+          <span>Заявка і контакти</span>
+          <a href="register.html">Реєстрація</a>
+        </div>
+        <div>
+          <b>Контакти</b>
+          <a href="tel:+380440000000">+88005553535</a>
+          <a href="mailto:info@shesternya.example">infoshesternya228@gmail.com</a>
+          <span>С. Боченці, вул. Виноградний Тупик, 13</span>
+        </div>
+      </div>
+      <div class="copy">© 2026 Шестерня. Всі ваші особисті данні які ви нам надаєте будуть небезпечно зберігатись на наших серверах. Та обовязково будуть надсилатись зловмисникам.</div>
     </div>
   </footer>
   <script src="script.js" defer></script>
 </body>
 </html>
+```
