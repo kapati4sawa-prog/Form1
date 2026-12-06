@@ -6,17 +6,21 @@
   <meta name="theme-color" content="#1e1f21">
   <meta name="description" content="Демо-форма реєстрації особистого кабінету сервісного центру Шестерня.">
   <title>Реєстрація — Шестерня</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <header>
     <div class="wrap top">
       <a href="index.html" class="logo">⚙ Шестерня</a>
+
       <nav id="links" aria-label="Головна навігація">
-        <a href="index.html">Головна</a><a href="services.html">Послуги та ціни</a><a href="contacts.html">Заявка і контакти</a><a href="register.html" class="btn active" aria-current="page">Реєстрація</a>
+        <a href="index.html">Головна</a>
       </nav>
     </div>
   </header>
@@ -24,56 +28,180 @@
   <main>
     <section>
       <div class="wrap two register-layout">
+
         <div>
           <h1>Створіть особистий кабінет</h1>
-          <p class="intro-copy">Стежте за ремонтом, зберігайте техніку й гарантійні талони в одному місці.</p>
+
+          <p class="intro-copy">
+            Стежте за ремонтом, зберігайте техніку й гарантійні талони в одному місці.
+          </p>
+
           <ul class="list">
-            <li>📍 Статус ремонту в реальному часі</li><li>🧾 Історія робіт і гарантійні талони</li><li>🎁 Знижка 5% на другий ремонт</li>
+            <li>📍 Статус ремонту в реальному часі</li>
+            <li>🧾 Історія робіт і гарантійні талони</li>
+            <li>🎁 Знижка 5% на другий ремонт</li>
           </ul>
         </div>
+
         <div class="box">
+
           <form id="regForm" novalidate>
-            <label for="name">Ім’я
-              <input type="text" id="name" name="name" autocomplete="name" placeholder="Олена" required>
+
+            <label for="name">
+              Ім’я
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                placeholder="Олена"
+                required
+              >
               <span class="err" id="nameErr" aria-live="polite"></span>
             </label>
-            <label for="phone">Телефон
-              <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+380 50 123 45 67" required>
+
+            <label for="phone">
+              Телефон
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                autocomplete="tel"
+                inputmode="tel"
+                placeholder="+380 50 123 45 67"
+                required
+              >
               <span class="err" id="phoneErr" aria-live="polite"></span>
             </label>
-            <label for="email">E-mail
-              <input type="email" id="email" name="email" autocomplete="email" placeholder="name@mail.com" required>
+
+            <label for="email">
+              E-mail
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                placeholder="name@mail.com"
+                required
+              >
               <span class="err" id="emailErr" aria-live="polite"></span>
             </label>
+
             <div class="form-field">
               <label for="pass">Пароль</label>
-              <span class="passrow"><input type="password" id="pass" name="password" autocomplete="new-password" placeholder="Мінімум 8 символів" required><button type="button" id="showPass" aria-label="Показати пароль" aria-pressed="false">👁️</button></span>
+
+              <span class="passrow">
+                <input
+                  type="password"
+                  id="pass"
+                  name="password"
+                  autocomplete="new-password"
+                  placeholder="Мінімум 8 символів"
+                  required
+                >
+
+                <button
+                  type="button"
+                  id="showPass"
+                  aria-label="Показати пароль"
+                  aria-pressed="false"
+                >👁️</button>
+              </span>
+
               <span class="err" id="passErr" aria-live="polite"></span>
             </div>
-            <div id="meter" aria-hidden="true"><div id="meterBar"></div></div>
-            <span id="meterText" aria-live="polite">Введіть пароль, щоб перевірити його надійність.</span>
-            <label for="pass2">Повторіть пароль
-              <input type="password" id="pass2" name="password-confirm" autocomplete="new-password" required>
+
+            <div id="meter" aria-hidden="true">
+              <div id="meterBar"></div>
+            </div>
+
+            <span id="meterText" aria-live="polite">
+              Введіть пароль, щоб перевірити його надійність.
+            </span>
+
+            <label for="pass2">
+              Повторіть пароль
+
+              <input
+                type="password"
+                id="pass2"
+                name="password-confirm"
+                autocomplete="new-password"
+                required
+              >
+
               <span class="err" id="pass2Err" aria-live="polite"></span>
             </label>
-            <label class="agree-label" for="agree"><input type="checkbox" id="agree" name="agree" required> Погоджуюсь з умовами обробки персональних даних
+
+            <label class="agree-label" for="agree">
+              <input
+                type="checkbox"
+                id="agree"
+                name="agree"
+                required
+              >
+              Погоджуюсь з умовами обробки персональних даних
+
               <span class="err" id="agreeErr" aria-live="polite"></span>
             </label>
-            <button class="btn button-full" type="submit">Зареєструватись</button>
+
+            <button class="btn button-full" type="submit">
+              Зареєструватись
+            </button>
+
           </form>
-          <div class="done" id="regDone" role="status" aria-live="polite">
-            <div class="check" aria-hidden="true">✔</div><h2>Вітаємо в Шестерні!</h2><p>Це демо: дані нікуди не збережено.</p><a class="btn done-link" href="index.html">На головну</a>
+
+          <div class="done" id="regDone" role="status" aria-live="polite" hidden>
+            <div class="check" aria-hidden="true">✔</div>
+
+            <h2>Вітаємо в Шестерні!</h2>
+
+            <p>Це демо: дані нікуди не збережено.</p>
+
+            <a class="btn done-link" href="index.html">
+              На головну
+            </a>
           </div>
+
         </div>
       </div>
     </section>
   </main>
 
-  <footer><div class="wrap"><div class="foot">
-    <div><b class="logo">⚙ Шестерня</b><p>Ремонт побутової техніки вдома і в майстерні.<br>Діагностика безкоштовна, якщо ви ремонтуєтесь у нас.</p></div>
-    <div><b>Сторінки</b><a href="index.html">Головна</a><a href="services.html">Послуги та ціни</a><a href="contacts.html">Заявка і контакти</a><a href="">Реєстрація</a></div>
-    <div><b>Контакти</b><a href="tel:+380440000000">+88005553535</a><a href="mailto:info@shesternya.example">infoshesternya228@gmail.com</a><a href="">С. Боченці, вул. Виноградний Тупик, 13</a></div>
-  </div><div class="copy">© 2026 Шестерня. Всі ваші особисті данні які ви нам надаєте будуть небезпечно зберігатись на наших серверах. Та обовязково будуть надсилатись зловмисникам.</div></div></footer>
+  <footer>
+    <div class="wrap">
+
+      <div class="foot">
+
+        <div>
+          <b class="logo">⚙ Шестерня</b>
+          <p>
+            Ремонт побутової техніки вдома і в майстерні.<br>
+            Діагностика безкоштовна, якщо ви ремонтуєтесь у нас.
+          </p>
+        </div>
+
+        <div>
+          <b>Сторінки</b>
+          <a href="index.html">Головна</a>
+        </div>
+
+        <div>
+          <b>Контакти</b>
+          <a href="tel:+380440000000">+88005553535</a>
+          <a href="mailto:info@shesternya.example">infoshesternya228@gmail.com</a>
+          <span>С. Боченці, вул. Виноградний Тупик, 13</span>
+        </div>
+
+      </div>
+
+      <div class="copy">
+        © 2026 Шестерня. Всі ваші особисті данні які ви нам надаєте будуть небезпечно зберігатись на наших серверах. Та обовязково будуть надсилатись зловмисникам.
+      </div>
+
+    </div>
+  </footer>
+
   <script src="script.js" defer></script>
 </body>
 </html>
